@@ -1,12 +1,6 @@
+-- Grounded in ernest-rutherford-ai (programs/launchpad/src/lib.rs, src/main.rs, scripts/rea_inspector.py, scripts/rsi_engine.py, symbol=RUTHERFO)
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
-  deriving Repr, DecidableEq
-
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
+def ernest_rutherford_aiInitialPrice : Nat := 100000
+def ernest_rutherford_aiSlope : Nat := 10
+def ernest_rutherford_aiDecimals : Nat := 9
 end LeanVerify

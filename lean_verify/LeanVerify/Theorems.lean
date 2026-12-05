@@ -1,0 +1,7 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms ernest_rutherford_ai_curve_price_nonzero
+#print axioms ernest_rutherford_ai_unauthorized_disburse_rejected
+#print axioms ernest_rutherford_ai_over_reserve_disburse_rejected
+#print axioms ernest_rutherford_ai_disburse_conserves_reserve
+end LeanVerify
